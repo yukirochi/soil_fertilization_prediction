@@ -1,0 +1,7 @@
+.venv
+dbt_fertile/.env
+dbt_fertile/profiles.yml
+dbt_fertile/.user.yml
+model/.env
+model/__pycache__
+logs
